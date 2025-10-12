@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: peaceful-aarav-d3a62dbef6-srv
+spec:
+  selector:
+    app: peaceful-aarav-d3a62dbef6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
